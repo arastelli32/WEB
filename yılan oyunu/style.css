@@ -1,0 +1,19 @@
+body{
+    background-color: ghostwhite;
+    text-align: center;
+    font-family:Arial ;
+
+}
+h1{
+    color: rgb(205, 227, 255);
+}
+canvas{
+    background-color: aliceblue;
+    border: 3px solid black;
+}
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: chartreuse;
+    color: ghostwhite;
+}
